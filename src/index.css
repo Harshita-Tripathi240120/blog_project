@@ -1,0 +1,33 @@
+.bg-darkblue {
+  background-color: #002B5B !important; /* You can adjust this shade */
+}
+
+/* footer code here */
+footer {
+  background-color: #002B5B; /* dark blue */
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* for login */
+body {
+  background-color: #f8f9fa; /* Optional: light background */
+}
+
+.card {
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+input.form-control {
+  padding: 10px;
+}
+
+
+.dashbord_blog_image_height
+{
+  height: 150px;
+}
+
+
